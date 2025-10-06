@@ -2,29 +2,18 @@ const path = require('path');
 const TerserPlugin = require('terser-webpack-plugin');
 const webpack = require('webpack');
 const WebpackDashDynamicImport = require('@plotly/webpack-dash-dynamic-import');
-
 const packagejson = require('./package.json');
-
 const dashLibraryName = packagejson.name.replace(/-/g, '_');
 
 module.exports = (env, argv) => {
-
     let mode;
-
     const overrides = module.exports || {};
-
-    // if user specified mode flag take that value
+    
     if (argv && argv.mode) {
         mode = argv.mode;
-    }
-
-    // else if configuration object is already set (module.exports) use that value
-    else if (overrides.mode) {
+    } else if (overrides.mode) {
         mode = overrides.mode;
-    }
-
-    // else take webpack default (production)
-    else {
+    } else {
         mode = 'production';
     }
 
@@ -35,9 +24,7 @@ module.exports = (env, argv) => {
     }
 
     const entry = overrides.entry || {main: './src/lib/index.js'};
-
     const devtool = overrides.devtool || 'source-map';
-
     const externals = ('externals' in overrides) ? overrides.externals : ({
         react: 'React',
         'react-dom': 'ReactDOM',
@@ -61,9 +48,19 @@ module.exports = (env, argv) => {
             rules: [
                 {
                     test: /\.jsx?$/,
-                    exclude: /node_modules/,
+                    // Include @kitware/vtk.js and react-vtk-js for transpilation
+                    exclude: /node_modules\/(?!(@kitware\/vtk\.js|react-vtk-js)\/).*/,
                     use: {
-                        loader: 'babel-loader'
+                        loader: 'babel-loader',
+                        options: {
+                            presets: [
+                                ['@babel/preset-env', {
+                                    targets: {
+                                        browsers: ['last 2 versions', 'ie >= 11']
+                                    }
+                                }]
+                            ]
+                        }
                     }
                 },
                 {

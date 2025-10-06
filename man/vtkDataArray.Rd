@@ -6,7 +6,7 @@
 \title{DataArray component}
 
 \description{
-DataArray is creating a vtkDataArray for the container fields It takes the following set of properties:   - type: 'Float32Array', 'Float64Array', 'Uint16Array', ...   - values: [number, number, ...]   - numberOfComponents: 1,   - registration: 'addArray', 'setScalars', ...
+DataArray is creating a vtkDataArray for the container fields It takes the following set of properties:   - type: 'Float32Array', 'Float64Array', 'Uint16Array', ...   - values: [number, number, ...]   - numberOfComponents: 1,   - registration: 'addArray', 'setScalars', ...
 }
 
 \usage{

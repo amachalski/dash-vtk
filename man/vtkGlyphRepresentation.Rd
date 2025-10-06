@@ -6,7 +6,7 @@
 \title{GlyphRepresentation component}
 
 \description{
-GlyphRepresentation using a source on port=1 as Glyph and the points of the source on port=0 to position the given glyphs It takes the following set of properties: - actor: Properties to assign to the vtkActor - mapper: Properties to assign to the vtkGlyph3DMapper - property: Properties to assign to the vtkProperty (actor.getProperty()) - colorMapPreset: Name of the preset to use for controlling the color mapping - colorDataRange: Range to use for the color scale
+GlyphRepresentation using a source on port=1 as Glyph and the points of the source on port=0 to position the given glyphs It takes the following set of properties: - actor: Properties to assign to the vtkActor - mapper: Properties to assign to the vtkGlyph3DMapper - property: Properties to assign to the vtkProperty (actor.getProperty()) - colorMapPreset: Name of the preset to use for controlling the color mapping - colorDataRange: Range to use for the color scale
 }
 
 \usage{

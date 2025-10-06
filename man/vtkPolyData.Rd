@@ -6,7 +6,7 @@
 \title{PolyData component}
 
 \description{
-PolyData is exposing a vtkPolyData to a downstream filter It takes the following set of properties:   - points: [x, y, z, x, y, z, ...],   - verts: [cellSize, pointId0, pointId1, ..., cellSize, pointId0, ...]   - lines: [cellSize, pointId0, pointId1, ..., cellSize, pointId0, ...]   - polys: [cellSize, pointId0, pointId1, ..., cellSize, pointId0, ...]   - strips: [cellSize, pointId0, pointId1, ..., cellSize, pointId0, ...] Cell connectivity helper property:   - connectivity: 'manual', // [manual, points, triangles, strips]
+PolyData is exposing a vtkPolyData to a downstream filter It takes the following set of properties:   - points: [x, y, z, x, y, z, ...],   - verts: [cellSize, pointId0, pointId1, ..., cellSize, pointId0, ...]   - lines: [cellSize, pointId0, pointId1, ..., cellSize, pointId0, ...]   - polys: [cellSize, pointId0, pointId1, ..., cellSize, pointId0, ...]   - strips: [cellSize, pointId0, pointId1, ..., cellSize, pointId0, ...] Cell connectivity helper property:   - connectivity: 'manual', // [manual, points, triangles, strips]
 }
 
 \usage{

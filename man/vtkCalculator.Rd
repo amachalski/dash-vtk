@@ -6,7 +6,7 @@
 \title{Calculator component}
 
 \description{
-Calculator is exposing a source or filter to a downstream filter It takes the following set of properties:   - name: 'scalars'    // name of the generated field   - location: 'POINT'  // POINT/CELL   - arrays: []         // Name of array to have access in formula   - formula: fn
+Calculator is exposing a source or filter to a downstream filter It takes the following set of properties:   - name: 'scalars'    // name of the generated field   - location: 'POINT'  // POINT/CELL   - arrays: []         // Name of array to have access in formula   - formula: fn
 }
 
 \usage{

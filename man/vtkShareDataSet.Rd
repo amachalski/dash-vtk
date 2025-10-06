@@ -6,7 +6,7 @@
 \title{ShareDataSet component}
 
 \description{
-ShareDataSet capture a dataset or a source and allow it to use it in another pipeline or representation.
+ShareDataSet capture a dataset or a source and allow it to use it in another pipeline or representation.
 }
 
 \usage{

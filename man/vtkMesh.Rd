@@ -6,7 +6,7 @@
 \title{Mesh component}
 
 \description{
-Mesh is exposing a vtkPolyData to a downstream filter It takes the following set of properties:   - state: { mesh: { ...polydata-props }, field: { ...dataArray } }
+Mesh is exposing a vtkPolyData to a downstream filter It takes the following set of properties:   - state: { mesh: { ...polydata-props }, field: { ...dataArray } }
 }
 
 \usage{

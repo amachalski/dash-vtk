@@ -6,7 +6,7 @@
 \title{Volume component}
 
 \description{
-Volume is exposing a vtkImageData to a downstream filter It takes the following set of properties:   - state: { image: { ...imagedata-props }, field: { ...dataArray } }
+Volume is exposing a vtkImageData to a downstream filter It takes the following set of properties:   - state: { image: { ...imagedata-props }, field: { ...dataArray } }
 }
 
 \usage{

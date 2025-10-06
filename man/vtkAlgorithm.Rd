@@ -6,7 +6,7 @@
 \title{Algorithm component}
 
 \description{
-Algorithm is exposing a source or filter to a downstream filter It takes the following set of properties:   - vtkClass: vtkClassName   - state: {}
+Algorithm is exposing a source or filter to a downstream filter It takes the following set of properties:   - vtkClass: vtkClassName   - state: {}
 }
 
 \usage{

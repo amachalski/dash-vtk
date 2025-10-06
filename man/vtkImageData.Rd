@@ -6,7 +6,7 @@
 \title{ImageData component}
 
 \description{
-ImageData is exposing a vtkImageData to a downstream filter It takes the following set of properties:   - dimensions: [nx, ny, nz],   - origin: [0, 0, 0]   - spacing: [1, 1, 1]   - direction: [       1, 0, 0,       0, 1, 0,       0, 0, 1     ]
+ImageData is exposing a vtkImageData to a downstream filter It takes the following set of properties:   - dimensions: [nx, ny, nz],   - origin: [0, 0, 0]   - spacing: [1, 1, 1]   - direction: [       1, 0, 0,       0, 1, 0,       0, 0, 1     ]
 }
 
 \usage{

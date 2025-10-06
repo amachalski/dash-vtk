@@ -24,9 +24,10 @@
   "author": "Kitware Inc <sebastien.jourdain@kitware.com> and Plotly Technologies <xinghan@plot.ly>",
   "license": "MIT",
   "dependencies": {
+    "@kitware/vtk.js": "^34.13.1",
     "@plotly/dash-component-plugins": "^1.2.0",
     "ramda": "^0.26.1",
-    "react-vtk-js": "^1.5.1"
+    "react-vtk-js": "^2.0.0"
   },
   "devDependencies": {
     "@babel/core": "^7.5.4",

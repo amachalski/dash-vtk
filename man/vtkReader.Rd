@@ -6,7 +6,7 @@
 \title{Reader component}
 
 \description{
-Reader is exposing a reader to a downstream filter It takes the following set of properties:   - vtkClass: vtk.js reader class name   - url: string   - parseAsText: string   - parseAsArrayBuffer: base64String
+Reader is exposing a reader to a downstream filter It takes the following set of properties:   - vtkClass: vtk.js reader class name   - url: string   - parseAsText: string   - parseAsArrayBuffer: base64String
 }
 
 \usage{
